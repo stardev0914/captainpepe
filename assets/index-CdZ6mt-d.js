@@ -114658,15 +114658,6 @@ const X_e = (n, e) => {
           imgFooterUrl: "/images/footer-bg.png",
         },
         backgroundColor: "#0C0C0C",
-        usefulLinks: [
-          { title: "Documentation", url: "/" },
-          {
-            title: "Whitepaper",
-            url: "https://kiranexus.com/documents/Kira%20Nexus%20Docs.pdf",
-          },
-          { title: "Announcements", url: "/" },
-          { title: "Audits", url: "/" },
-        ],
         presale: [
           { title: "How To Buy", url: "/how-to-buy" },
           { title: "Support", url: "/" },
@@ -119873,12 +119864,7 @@ function KSe() {
       { title: e("ecosystem"), url: "#ecosystem" },
       { title: e("howToBuy"), url: "#how-to-buy" },
       { title: e("tokenomics"), url: "#tokenomics" },
-      { title: e("staking"), url: "/staking" },
       { title: e("battlePlan"), url: "#battle-plan" },
-      {
-        title: e("whitepaper"),
-        url: `${window.location.origin}/document/WPPCaptainPepe.pdf?v=1`,
-      },
       { title: e("faq").toUpperCase(), url: "#faq" },
     ],
     $ = pt.useCallback(() => {
@@ -120539,7 +120525,6 @@ function JSe() {
 const e9e = [
   { title: "Telegram", url: "https://t.me/CaptainPepeNews", icon: "telegram" },
   { title: "Twitter (X)", url: "https://x.com/Captainpepe2025", icon: "x" },
-  { title: "Email", url: "mailto:assemble@captainpepe.io", icon: "mail" },
 ];
 function pF({ items: n }) {
   const r = h3().pathname === "/";
@@ -120609,12 +120594,7 @@ function t9e() {
       { title: n("ecosystem"), url: "ecosystem" },
       { title: n("howToBuy"), url: "how-to-buy" },
       { title: n("tokenomics"), url: "tokenomics" },
-      { title: n("staking"), url: "/staking" },
       { title: n("battlePlan"), url: "battle-plan" },
-      {
-        title: n("whitepaper"),
-        url: `${window.location.origin}/document/WPPCaptainPepe.pdf?v=1`,
-      },
       { title: n("faq"), url: "faq" },
     ];
   return ee.jsx("footer", {
@@ -120683,23 +120663,6 @@ function t9e() {
                           "size-10": r.icon === "x",
                         }),
                       }),
-                    }),
-                  },
-                  i
-                )
-              ),
-            }),
-            ee.jsx("ul", {
-              className: "flex flex-col items-center gap-2 lg:items-start",
-              children: e.map((r, i) =>
-                ee.jsx(
-                  "li",
-                  {
-                    children: ee.jsx(_x, {
-                      to: r.url,
-                      className:
-                        "text-lg uppercase text-primary hover:underline lg:text-2xl",
-                      children: r.title,
                     }),
                   },
                   i
@@ -123707,24 +123670,6 @@ function D9e() {
               className:
                 "duration-150 group-hover:drop-shadow-[0_0_10px_#FACB49]",
             }),
-          }),
-          ee.jsx("a", {
-            href: "https://app.solidproof.io/projects/captain-pepe",
-            target: "_blank",
-            rel: "noopener noreferrer",
-            className:
-              "group absolute bottom-0 right-0 max-w-56 translate-y-3/4 max-lg:translate-x-[15%] sm:max-w-72 lg:-translate-y-full",
-            children: ee.jsx(mh.LazyLoadImage, {
-              src: "/images/home/audit.webp",
-              className:
-                "duration-150 group-hover:drop-shadow-[0_0_10px_#FACB49]",
-            }),
-          }),
-          ee.jsx(mh.LazyLoadImage, {
-            src: "/images/home/invite.gif",
-            className:
-              "absolute right-0 top-0 z-10 w-28 -translate-y-1/3 translate-x-[15%] cursor-pointer sm:w-36 lg:-translate-x-1/2 lg:translate-y-full",
-            onClick: () => o(!0),
           }),
           ee.jsxs("div", {
             className: "left-1/2 top-0 z-10 mx-auto h-max w-full max-w-md rounded-2xl border-black max-lg:mb-20 max-lg:mt-6 max-lg:border-4 max-lg:bg-[#734c5c] max-lg:p-6 max-lg:shadow-[6px_6px_#fae39e] lg:absolute lg:max-w-[355px] lg:-translate-x-1/4 lg:translate-y-[46%] mt-[100px]",
@@ -127317,7 +127262,6 @@ const dPe = {
     ecosystem: "Ecosystem ",
     howToBuy: "HOW TO BUY ",
     tokenomics: "Tokenomic ",
-    staking: "Staking ",
     battlePlan: "Battle Plan ",
     whitepaper: "WhitePaper ",
     faq: "FAQ ",
@@ -127522,7 +127466,6 @@ Make sure to keep a small amount of ETH in your wallet to cover gas fees.`,
     Staking_27: "ECOSYSTEM ",
     Staking_28: "How To Buy ",
     Staking_29: "Tokenomic",
-    Staking_30: "Staking ",
     Staking_31: "Battle Plan ",
     Staking_32: "WhitePaper",
     Staking_33:
