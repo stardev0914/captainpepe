@@ -120043,6 +120043,38 @@ function KSe() {
                         onClick: l,
                         children: e("connectWallet"),
                       }),
+                      ee.jsxs(P5, {
+                    bgColor: "#FEE5A9",
+                    shadowColor: "#75505F",
+                    className:
+                      "relative flex min-w-32 items-center justify-center gap-2 px-3 py-2.5 font-coffeeSoda text-sm text-black max-xl:hidden",
+                    onClick: () => C(!w),
+                    children: [
+                      ee.jsx(mh.LazyLoadImage, {
+                        src: "/images/icon/global.svg",
+                      }),
+                      S == null ? void 0 : S.lang,
+                      w
+                        ? ee.jsx("ul", {
+                            className:
+                              "scrollbar absolute left-0 top-12 z-10 max-h-80 w-full space-y-2 overflow-auto rounded-xl border bg-[#FEE5A9] px-3 py-2 text-left font-exo2 text-sm font-medium",
+                            children: DT.map((U) =>
+                              ee.jsx(
+                                "li",
+                                {
+                                  onClick: () => {
+                                    localStorage.setItem("lang", U.code),
+                                      t.changeLanguage(U.code);
+                                  },
+                                  children: U.lang,
+                                },
+                                U.code
+                              )
+                            ),
+                          })
+                        : null,
+                    ],
+                  }),
                 ],
               }),
               ee.jsx("button", {
