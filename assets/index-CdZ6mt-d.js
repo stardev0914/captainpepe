@@ -119920,7 +119920,7 @@ function KSe() {
           );
     };
   return ee.jsxs("header", {
-    className: "fixed top-0 z-50 h-[3.75rem] w-full bg-[#0F172A] text-white",
+    className: "fixed top-0 z-50 h-[6.75rem] w-full bg-[#0F172A] text-white",
     children: [
       ee.jsxs("div", {
         className:
@@ -120066,6 +120066,35 @@ function KSe() {
             onClick: $,
           }),
         ],
+      }),
+      ee.jsx(BZ, {
+        autoFill: !0,
+        children: ee.jsxs("div", {
+          className:
+            "flex w-full items-center justify-between gap-24 bg-[#1E293B] pb-3.5 pt-2.5",
+          children: [
+            ee.jsx("p", {
+              className: "ml-24 text-xl uppercase text-white",
+              children: r("joinPresale"),
+            }),
+            ee.jsx("img", {
+              src: "/images/icon/light.svg",
+              alt: "",
+              width: 24,
+              height: 24,
+            }),
+            ee.jsx("p", {
+              className: "text-xl uppercase text-white",
+              children: r("becomeHero"),
+            }),
+            ee.jsx("img", {
+              src: "/images/icon/light.svg",
+              alt: "",
+              width: 24,
+              height: 24,
+            }),
+          ],
+        }),
       }),
     ],
   });
@@ -127255,7 +127284,7 @@ Jo.hasLoadedNamespace;
 Jo.loadNamespaces;
 Jo.loadLanguages;
 const dPe = {
-    Home_0: "JOIN THE $CAPE PRESALE ",
+    Home_0: "JOIN THE $CAPE MOVEMENT ",
     Home_1: "BECOME A MEME HERO BEFORE LIFTOFF!",
     connectWallet: "CONNECT WALLET ",
     about: "About ",
@@ -127400,7 +127429,7 @@ The more $CAPE you hold, the more power you wield in the Pepeverse.`,
       "Disclaimer: CaptainPepe is a meme-based project for entertainment. $CAPE is a utility memecoin. Nothing here is financial advice. Always DYOR. Crypto is risky — stake and trade wisely.",
   },
   hPe = {
-    joinPresale: "JOIN THE $CAPE PRESALE ",
+    joinPresale: "JOIN THE $CAPE MOVEMENT ",
     becomeHero: "BECOME A MEME HERO BEFORE LIFTOFF!",
     "Buy with card_2": "CONNECT WALLET ",
     "Buy with card_3": "About ",
